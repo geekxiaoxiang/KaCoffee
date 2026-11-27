@@ -1,0 +1,25 @@
+# Gradle & Build outputs
+.gradle/
+.gradle-dist/
+.gradle-home/
+.kotlin/
+build/
+app/build/
+captures/
+.cxx/
+
+# Local Android SDK & machine-specific config
+.android-sdk/
+local.properties
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Signing & binary artifacts
+*.keystore
+*.jks
+*.apk
+*.aab
