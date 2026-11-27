@@ -1,0 +1,4 @@
+-keepattributes *Annotation*, InnerClasses
+-dontnote kotlinx.serialization.AnnotationsKt
+-keep,includedescriptorclasses class com.kacoffee.app.data.**$$serializer { *; }
+-keepclassmembers class com.kacoffee.app.data.** { *** Companion; }

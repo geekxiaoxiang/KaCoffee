@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.KaCoffee" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#120C09</item>
+        <item name="android:navigationBarColor">#120C09</item>
+    </style>
+
+    <style name="Theme.KaCoffee.Transparent" parent="android:Theme.Translucent.NoTitleBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>
