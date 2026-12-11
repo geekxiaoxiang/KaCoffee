@@ -64,6 +64,3 @@ KaCoffee_Android_v2/
    ./gradlew testDebugUnitTest assembleDebug
    ```
    输出的 APK 位于 `app/build/outputs/apk/debug/app-debug.apk`。
-
-## iOS 版本移植说明
-如果你负责将本项目转换为 iOS 版本，请直接阅读 👉 **[docs/IOS_PORTING_GUIDE.md](docs/IOS_PORTING_GUIDE.md)**，内含完整的技术栈映射表、SwiftData 数据模型、共享静态资源清单、视觉色值规范、核心算法公式与跨端兼容 JSON 备份格式。
