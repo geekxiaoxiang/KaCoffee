@@ -5,17 +5,17 @@
 
 ### 界面截图预览
 <p align="center">
-  <img width="170" src="https://github.com/user-attachments/assets/d4ea6721-bbfa-4a04-848a-4f08b3062d30" />
-  <img width="170" src="https://github.com/user-attachments/assets/b4f54ef6-af81-49d5-b717-444fa6188a46" />
-  <img width="170" src="https://github.com/user-attachments/assets/58dd18aa-8965-4e49-8eaf-c6c1360ee341" />
-  <img width="170" src="https://github.com/user-attachments/assets/9e26450d-2141-4ad2-8639-ad4b2edf0e67" />
-  <img width="170" src="https://github.com/user-attachments/assets/f4f8ec24-6bd3-4fff-8721-0eb41479bc2b" />
+  <img width="18.5%" src="https://github.com/user-attachments/assets/d4ea6721-bbfa-4a04-848a-4f08b3062d30" />
+  <img width="18.5%" src="https://github.com/user-attachments/assets/b4f54ef6-af81-49d5-b717-444fa6188a46" />
+  <img width="18.5%" src="https://github.com/user-attachments/assets/58dd18aa-8965-4e49-8eaf-c6c1360ee341" />
+  <img width="18.5%" src="https://github.com/user-attachments/assets/9e26450d-2141-4ad2-8639-ad4b2edf0e67" />
+  <img width="18.5%" src="https://github.com/user-attachments/assets/f4f8ec24-6bd3-4fff-8721-0eb41479bc2b" />
   <br />
-  <img width="170" src="https://github.com/user-attachments/assets/c829c2cd-e3e4-450e-84ea-2038cb220dba" />
-  <img width="170" src="https://github.com/user-attachments/assets/c7fd44b3-9026-4a46-a0e7-08f1901fe614" />
-  <img width="170" src="https://github.com/user-attachments/assets/a426f20a-eecf-4989-9d43-1df7ff5662d2" />
-  <img width="170" src="https://github.com/user-attachments/assets/fe0d7247-6f79-47a7-904a-0f54dd379daf" />
-  <img width="170" src="https://github.com/user-attachments/assets/76db4cca-31b3-4b6d-9e2f-f2e6a864865e" />
+  <img width="18.5%" src="https://github.com/user-attachments/assets/c829c2cd-e3e4-450e-84ea-2038cb220dba" />
+  <img width="18.5%" src="https://github.com/user-attachments/assets/c7fd44b3-9026-4a46-a0e7-08f1901fe614" />
+  <img width="18.5%" src="https://github.com/user-attachments/assets/a426f20a-eecf-4989-9d43-1df7ff5662d2" />
+  <img width="18.5%" src="https://github.com/user-attachments/assets/fe0d7247-6f79-47a7-904a-0f54dd379daf" />
+  <img width="18.5%" src="https://github.com/user-attachments/assets/76db4cca-31b3-4b6d-9e2f-f2e6a864865e" />
 </p>
 
 ## 核心功能一览
