@@ -3,6 +3,17 @@
 > **工作日 2 秒防失眠，周末记下好风味。**  
 > 一款融合 **复古胡桃木咖啡馆氛围 × 实时咖啡因代谢曲线 × 小红书风活页拼贴手账 × 小幸运月度账单** 的原生咖啡记录应用。
 
+<img width="1080" height="1920" alt="qa00" src="https://github.com/user-attachments/assets/0ae59257-f071-4f3a-91e8-671b535dec54" />
+<img width="1080" height="1920" alt="qa01" src="https://github.com/user-attachments/assets/b04a0fa8-5155-4122-bd98-1b231eb4d6a9" />
+<img width="1080" height="1920" alt="qa02" src="https://github.com/user-attachments/assets/858ee806-5ce3-4d80-a308-e3af0ece1c0c" />
+<img width="1080" height="1920" alt="qa03" src="https://github.com/user-attachments/assets/1eb1b57d-b858-4727-97c2-4f695176cd6e" />
+<img width="1080" height="1920" alt="qa05" src="https://github.com/user-attachments/assets/ec0c6196-f8e6-4cdd-a3a4-5c17f7456c38" />
+<img width="1080" height="1920" alt="qa06" src="https://github.com/user-attachments/assets/4f55beae-9831-474f-8b8c-296bbfdea93c" />
+<img width="1080" height="1920" alt="qa07" src="https://github.com/user-attachments/assets/0f197c8f-9da7-4a1d-ab54-850ccfb655bc" />
+<img width="1080" height="1920" alt="qa09" src="https://github.com/user-attachments/assets/df200e0c-c245-4063-ae16-aa93f97ca95b" />
+<img width="1080" height="1920" alt="qa11" src="https://github.com/user-attachments/assets/44e9bff4-3272-4ea6-884b-f68a5ead061d" />
+<img width="1080" height="1920" alt="qa12" src="https://github.com/user-attachments/assets/dce7079d-3453-4c6f-aa8c-f87054d9ecb3" />
+
 ## 核心功能一览
 - **极速记录 & 实时防失眠监测（首页）**
   - 咧嘴笑小咖豆动态主卡：展示今日摄入总 `mg`、杯数、每日上限进度条、当前体内剩余咖啡因及睡前预计残留；
