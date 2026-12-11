@@ -5,11 +5,9 @@
 
 ### 界面截图预览
 
-| qa00 | qa01 | qa02 | qa03 | qa05 |
 | :---: | :---: | :---: | :---: | :---: |
 | <img width="200" alt="qa00" src="https://github.com/user-attachments/assets/0ae59257-f071-4f3a-91e8-671b535dec54" /> | <img width="200" alt="qa01" src="https://github.com/user-attachments/assets/b04a0fa8-5155-4122-bd98-1b231eb4d6a9" /> | <img width="200" alt="qa02" src="https://github.com/user-attachments/assets/858ee806-5ce3-4d80-a308-e3af0ece1c0c" /> | <img width="200" alt="qa03" src="https://github.com/user-attachments/assets/1eb1b57d-b858-4727-97c2-4f695176cd6e" /> | <img width="200" alt="qa05" src="https://github.com/user-attachments/assets/ec0c6196-f8e6-4cdd-a3a4-5c17f7456c38" /> |
 
-| qa06 | qa07 | qa09 | qa11 | qa12 |
 | :---: | :---: | :---: | :---: | :---: |
 | <img width="200" alt="qa06" src="https://github.com/user-attachments/assets/4f55beae-9831-474f-8b8c-296bbfdea93c" /> | <img width="200" alt="qa07" src="https://github.com/user-attachments/assets/0f197c8f-9da7-4a1d-ab54-850ccfb655bc" /> | <img width="200" alt="qa09" src="https://github.com/user-attachments/assets/df200e0c-c245-4063-ae16-aa93f97ca95b" /> | <img width="200" alt="qa11" src="https://github.com/user-attachments/assets/44e9bff4-3272-4ea6-884b-f68a5ead061d" /> | <img width="200" alt="qa12" src="https://github.com/user-attachments/assets/dce7079d-3453-4c6f-aa8c-f87054d9ecb3" /> |
 
